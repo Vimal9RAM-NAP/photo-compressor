@@ -9,8 +9,9 @@
 ![JSZip](https://img.shields.io/badge/JSZip-333333?style=flat-square&logo=javascript&logoColor=white)
 ![WebP](https://img.shields.io/badge/WebP-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
-A lightweight, browser-based image compression tool that helps reduce image file sizes while maintaining control over output quality and dimensions.
-PIC Leaner allows users to compress multiple images, compare original and compressed versions through an interactive preview, and download individual results or export everything as a ZIP archive.
+*A lightweight, browser-based image compression tool that helps reduce image file sizes while maintaining control over output quality and dimensions.*
+
+***PIC Leaner*** *allows users to compress multiple images, compare original and compressed versions through an interactive preview, and download individual results or export everything as a ZIP archive.*
 
 ## Features
 
@@ -26,8 +27,9 @@ PIC Leaner allows users to compress multiple images, compare original and compre
 
 ## Preview
 
-The application provides a side-by-side comparison interface with a draggable slider to inspect the differences between the original and compressed images.
-Compression statistics are displayed alongside the preview to help evaluate the resulting file size.
+*The application provides a side-by-side comparison interface with a draggable slider to inspect the differences between the original and compressed images.*
+
+*Compression statistics are displayed alongside the preview to help evaluate the resulting file size.*
 
 ## Tech Stack
 
@@ -78,7 +80,7 @@ cd pic-leaner
 
 Open `index.html` in your browser.
 
-Alternatively, use a local development server:
+*Alternatively, use a local development server:*
 
 ```bash
 python3 -m http.server 8000
